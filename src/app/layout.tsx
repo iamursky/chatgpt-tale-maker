@@ -3,15 +3,19 @@ import "./globals.css";
 import type { Metadata } from "next";
 import type { PropsWithChildren } from "react";
 
+import { Providers } from "./providers";
+
 export const metadata: Metadata = {
   title: "ChatGPT Tale Maker",
-  description: "Create tales with ChatGPT",
+  description: "Make tales with ChatGPT",
 };
 
 export default function RootLayout({ children }: PropsWithChildren) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <Providers>{children}</Providers>
+      </body>
     </html>
   );
 }
